@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e200-library-rules-2026-11-24": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e200-library-rules-2026-11-24/",
+   "decision_id": "fd_94d00d5944024d3e88640d8b",
+   "ip_flagged": 0,
+   "merkle_root": "d53bce61ecd48fb588fc3d7c6341a599233c9e1b6fd7ac8095fa800e55000e64",
+   "seal_label": "OMEGA-000000151",
+   "seal_number": 151,
+   "sealed_at": "2026-11-24T18:40:45Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e200_offline.py: exit 0 \u00b7 E200: 33/33 checks OK"
+  }
+ }
+}

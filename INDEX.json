@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e200-library-rules-2026-11-24",
+  "seal": "OMEGA-000000151",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T18:40:45Z",
+  "sealed_merkle_root": "d53bce61ecd48fb588fc3d7c6341a599233c9e1b6fd7ac8095fa800e55000e64",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]
